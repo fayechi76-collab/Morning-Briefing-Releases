@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Morning Briefing</title>
+<style>body{font:1.15rem system-ui;background:#f3f4ed;color:#173d3d;max-width:28rem;margin:15vh auto;padding:1.5rem}a{display:block;color:white;background:#173d3d;padding:1rem;margin:.75rem 0;border-radius:1rem}</style>
+<h1>Morning Briefing</h1>
+<a id="en" lang="en" href="https://github.com/fayechi76-collab/Morning-Briefing-Releases/blob/main/guide/README.en.md">English</a>
+<a id="de" lang="de" href="https://github.com/fayechi76-collab/Morning-Briefing-Releases/blob/main/guide/README.de.md">Deutsch</a>
+<a id="zh" lang="zh" href="https://github.com/fayechi76-collab/Morning-Briefing-Releases/blob/main/guide/README.zh.md">中文</a>
+<script>
+function selectLanguage(languages){
+ for(const tag of languages){
+  const code=tag.toLowerCase().split(/[-_]/)[0];
+  if(["en","de","zh"].includes(code))return code;
+ }
+ return "en";
+}
+const preferred=selectLanguage(navigator.languages?.length?navigator.languages:[navigator.language||"en"]);
+location.replace(document.getElementById(preferred).href);
+</script>
+</html>
